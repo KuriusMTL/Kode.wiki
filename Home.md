@@ -7,8 +7,8 @@ Kode is a dynamic and lightweight programming language designed by Eduard A. and
 ## Getting Started
 | Getting Started |
 |-----------------|
-| [Installation]()             |
-| [Variables]()                |
-| [Functions]()                |
+| [Installation](https://github.com/PersoSirEduard/Kode/wiki/Installation)             |
+| [Variables](https://github.com/PersoSirEduard/Kode/wiki/Variables)                |
+| [Functions](https://github.com/PersoSirEduard/Kode/wiki/Functions)                |
 
 
