@@ -17,6 +17,14 @@ val array = [1,2,3]
 print(typeOf(array)) # prints int[]
 ```
 
+### Len
+The length of the array can be found using the `len()` function.
+```
+val array = ["a", "b", "c"]
+print(len(array)) # prints 3
+```
+This can be useful in [for loops](https://github.com/PersoSirEduard/Kode/wiki/Loops#looping-over-an-array).
+
 ### Append
 To add values to an array, the `append(array, element)` function can be used. **Append returns the new array and does not modify the original, it must be assigned to it instead.**
 ```
