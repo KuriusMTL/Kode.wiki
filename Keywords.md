@@ -12,3 +12,5 @@
 * func
 * return
 * end
+* self
+* super
