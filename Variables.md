@@ -26,13 +26,6 @@ is equivalent to
 string myVariable = "Hello World!"
 ```
 
-### TypeOf function
-The type of a variable can be found using the `typeOf()` function.
-```
-val myVariable = 1
-print(typeOf(myVariable)) # prints int
-```
-
 ## Setting a new value
 Modifying the value of a variable with another value of the **same type** is straightforward as follows:
 ```
