@@ -1,13 +1,23 @@
+### Basic Condition check with if/else if/else
+```
+if myCondition
+    print("Condition is true)
+else if mySecondCondition
+    print("Second condition is true)
+else
+    print("Both are false")
+end if
+```
 
 ### Boolean Operators
 ```
-if condition1 and condition2
+if myCondition and mySecondCondition
     print("Both conditions are true")
-else if not condition1
+else if not myCondition
     print("condition1 is false")
-else if condition1 or condition2
+else if myCondition or mySecondCondition
     print("At least one condition is true")
 else
-    print("This is getting confusing")
+    print("This is getting confusing, but you get the point")
 end if
 ```
