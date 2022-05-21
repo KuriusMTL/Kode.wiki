@@ -6,5 +6,9 @@
 * float
 * string
 * bool
-* func
 * null
+
+### Function declaration
+* func
+* return
+* end
