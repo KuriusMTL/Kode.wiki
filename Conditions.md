@@ -1,4 +1,4 @@
-### Basic Condition check with if/else if/else
+## Basic Condition check with if/else if/else
 ```
 if myCondition
     print("Condition is true)
