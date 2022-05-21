@@ -11,30 +11,6 @@ Comments are bits of text embedded to code with the function of describing the c
 val myVariable = "Hello World!" # this is another comment
 ```
 
-## Variables
-Any type of variable can be initialized with the keyword `val`. It is also possible to specify the type of the variable at its initialization, for example with `int`, `float`, `bool` or `string`.
-```
-int myInteger = 5
-float myFloat = 2.5
-bool myBoolean = true
-string myString = "Kode is the best!"
-```
-### Type errors
-When creating or modifying a variable, its new value must be the same type as the variable's type at initialization. In order to override a variable's type, you can use the `:=` operator.
-```
-val myVariable = 100 # Variable is initialized with type int
-
-myVariable = "I love Kode" # This will cause an error
-
-myVariable := "I love Kode" # Replacing the line above with this one will have the desired behavior
-```
-If a variable will change type, it is better practice to initialize it with `val`, even if type overriding is possible with type specification at initialization.
-```
-int myInt = 50
-
-myInt := "This isn't an integer" # Even though this will not cause an error, it should be avoided
-```
-
 ### Arrays
 Just like variables, arrays can be created with the keyword `val`, or with specific type. If an array will only contain one type of values, it is possible to initialize it with `int[]`, `float[]`, `bool[]` or `string[]`.
 ```
