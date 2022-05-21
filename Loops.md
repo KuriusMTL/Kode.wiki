@@ -8,6 +8,7 @@ for i < 10
 end for
 ```
 
+### Looping over an array
 One very useful application of the for loop is to loop over the values of an array. Here is an example of a for loop that prints the values in an array:
 ```
 val array = [1, 2, 3]
