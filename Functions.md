@@ -82,3 +82,18 @@ val p = Parent()
 print(p.child(1,2)) # prints 3
 ```
 It is also possible to access it directly like so: `print(Parent().child(1, 2))`.
+
+In order to access the parent of a child, for example to refer to another child, you can use the keyword `super`.
+```
+func Parent() func
+    func child1(int int1, int int2) int
+        return int1 + int2
+    end child1
+
+    func child2(int int3, int int4) int
+        return 2 * super.child1(int3, int4)
+    end child2
+    return self
+end Parent
+```
+In this example, `child2` would return the double of the sum. Here, the `super` keyword is redundant, but it could be useful in order to refer to the parent if it's a pseudo-class.
