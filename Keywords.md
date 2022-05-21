@@ -15,6 +15,7 @@
 * self
 * super
 
-### Conditions
+### Conditions and Loops
 * if
 * else
+* for
