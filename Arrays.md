@@ -30,6 +30,7 @@ append(myArray, "Kode")
 ```
 After this, myArray contains `[1, 2, "Fred", "Eduard"]`
 
+### Truncate
 To remove values from an array, the `truncate(array, index)` function can be used. **Just like append, truncate returns the modified array.**
 ```
 val myArray = [1, 2, "Fred", "Eduard"]
