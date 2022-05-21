@@ -1,4 +1,4 @@
-These are all the built-in functions in Kode. These names cannot be assigned to variables, as they are reserved.
+**These are all the built-in functions in Kode. These names cannot be assigned to variables, as they are reserved.**
 
 ### print(arg) -> string
 Prints its argument to the console.
