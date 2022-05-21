@@ -53,7 +53,7 @@ print(add())
 val a = "hello"
 ```
 ### Using the `new` keyword
-If the user wants to have a function only have itself as scope, they can add the `new` keyword in front of the call. For example, this would now cause an error:
+If the user wants to have a function only have itself as scope, they can add the `new` keyword in front of the call. For example, this would now cause an undefined variable error:
 ```
 val a = "hello"
 
@@ -65,4 +65,20 @@ print(new add())
 ```
 
 ## Sub-functions and pseudo-classes
-A function can have other functions inside of it. 
+A function can have other functions inside of it. This doesn't affect the scope of either function. This means the child function still has access to any variables declared before it is called, even outside its parent.
+
+However, in order to access the child, the parent must be set up in a way that it acts as a pseudo-class. In Kode, this means the parent class must be built as an object and return itself. Here is an example of parent-child functions with the parent acting as a pseudo-class:
+```
+func Parent() func
+    func child(int int1, int int2) int
+        return int1 + int2
+    end child
+    return self
+end Parent
+```
+In order to access the child function, the user must first create the Parent:
+```
+val p = Parent()
+print(p.child(1,2)) # prints 3
+```
+It is also possible to access it directly like so: `print(Parent().child(1, 2))`.
