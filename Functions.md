@@ -11,3 +11,9 @@ func add(int num1, int num2) int
     return num1 + num2
 end add
 ```
+Here is another example of a function that doesn't have a return type:
+```
+func printString(string strToPrint)
+    print(strToPrint)
+end printString
+```
