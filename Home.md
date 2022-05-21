@@ -12,7 +12,7 @@ Kode is a dynamic and lightweight programming language designed by Eduard A. and
 | [Functions](https://github.com/PersoSirEduard/Kode/wiki/Functions)                |
 | [Arrays](https://github.com/PersoSirEduard/Kode/wiki/Arrays)                |
 | [Conditions](https://github.com/PersoSirEduard/Kode/wiki/Conditions)                |
-| [Loops](https://github.com/PersoSirEduard/Kode/wiki/Loops)                |
-| [Built-in functions](https://github.com/PersoSirEduard/Kode/wiki/Loops)                |
+| [Loops](https://github.com/PersoSirEduard/Kode/wiki/Loops)|
+| [Built-in functions](https://github.com/KuriusMTL/Kode/wiki/Built-in-functions)|
 
 
