@@ -6,7 +6,7 @@ Just like variables, arrays can be created with the keyword `val`, or with speci
 val arrayOfValues = [1, "Kode", true, 0.2]
 int[] arrayOfInts = [1, 2, 3, 4]
 ```
-These operations on `arrayOfFloats` will cause errors:
+These operations will cause errors:
 ```
 float[] arrayOfFloats = [1.4, 1.5, "hello"]
 string[] arrayOfStrings = "my string is not in an array"
