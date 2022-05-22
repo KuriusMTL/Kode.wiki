@@ -96,4 +96,4 @@ func Parent() func
     return self
 end Parent
 ```
-In this example, `child2` would return the double of the sum. Here, the `super` keyword is redundant, but it could be useful in order to refer to the parent if it's a pseudo-class.
+In this example, `child2` would return the double of the sum.
