@@ -1,7 +1,7 @@
 **Important: Functions must always be defined before they are called.**
 
 ## Syntax
-The basic syntax for creating a function in code is like so:
+The basic syntax for creating a function in Kode is like so:
 ```
 func functionName(type nameOfArg1, type nameOfArg2) returnType
     # Function logic here
