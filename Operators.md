@@ -194,6 +194,6 @@ print(typeOf(output))
 
 # Output:
 # 1.414213
-# integer
+# float
 ```
 
