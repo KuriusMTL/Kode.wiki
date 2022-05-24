@@ -45,8 +45,8 @@ print(typeOf(output))
 # Hello World
 # string
 ```
-## Substraction
-Substrations can be performed between any numerical data types.
+## Subtraction
+Subtrations can be performed between any numerical data types.
 
 **int - int = int**
 ```
