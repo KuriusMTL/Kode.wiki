@@ -170,7 +170,7 @@ print(typeOf(output))
 # float
 ```
 
-## Powers & Square Roots
+## Power & Square Root
 Power & square root can be performed with any numerical data types.
 
 **int ^ int = int**
