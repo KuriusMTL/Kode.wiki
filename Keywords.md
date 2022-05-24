@@ -19,3 +19,8 @@
 * if
 * else
 * for
+
+### Boolean operators
+* and
+* or
+* not
