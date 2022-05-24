@@ -10,6 +10,7 @@ end if
 ```
 
 ### Boolean Operators
+Kode supports boolean checks between conditions with the keywords `and`, `or` and `not`.
 ```
 if myCondition and mySecondCondition
     print("Both conditions are true")
