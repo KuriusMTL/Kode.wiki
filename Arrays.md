@@ -45,3 +45,6 @@ val myArray = [1, 2, "Fred", "Eduard"]
 myArray = truncate(myArray, 0)
 ```
 After this, myArray contains `[2, "Fred", "Eduard"]`
+
+### Printing arrays
+At the moment, printing arrays directly is not supported in Kode.
