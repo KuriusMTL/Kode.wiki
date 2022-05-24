@@ -30,5 +30,7 @@ Returns a new array consisting of the original array from which the element at t
 ### random() -> float
 Returns a random float between 0 (included) and 1 (excluded)
 ## Math functions
-### round(float) -> int
-Returns the float rounded to the nearest int.
+### round(float | int) -> float | int
+Returns the float rounded to the nearest integer number.
+### sqrt(float | int) -> float | int
+Returns the square root of a number.
